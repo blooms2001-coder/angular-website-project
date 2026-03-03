@@ -1,0 +1,20 @@
+nav {
+  display: flex;
+  justify-content: space-evenly;  /* Distribute buttons evenly */
+  gap: 20px;  /* Space between buttons */
+}
+
+nav a {
+  text-decoration: none;  /* Remove underline from links */
+  padding: 10px 20px;  /* Add padding around the buttons */
+  font-weight: bold;  /* Make the text bold */
+  color: #333;  /* Set link color */
+  border: 1px solid #ccc;  /* Optional: add border to the links */
+  border-radius: 5px;  /* Optional: add rounded corners */
+  background-color: #f4f4f4;  /* Optional: background color */
+}
+
+nav a:hover {
+  background-color: #4CAF50;  /* Change background on hover */
+  color: white;  /* Change text color on hover */
+}
